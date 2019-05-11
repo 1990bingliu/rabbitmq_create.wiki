@@ -11,3 +11,6 @@
   Process: 3750 ExecStart=/usr/lib/rabbitmq/bin/rabbitmq-server (code=exited, status=1/FAILURE)
  Main PID: 3750 (code=exited, status=1/FAILURE)
 ```
+
+最后认为是erlang与rabbitmq的版本不匹配。与把erlang与rabbitmq都重新卸载；查看了apt-cache的erlang与rabbitmq的的版本；
+发现apt自动安装的erlang；
