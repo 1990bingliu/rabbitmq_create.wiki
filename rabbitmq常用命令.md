@@ -31,3 +31,4 @@ sudo rabbitmqctl clear_permissions [-p VHostPath] User
 * 查看虚拟机列表 `sudo rabbitmqctl list_vhosts`
 * 添加一个虚拟主机 `sudo rabbitmqctl add_vhost`
 * 查看指定虚拟主机下的权限 `sudo rabbitmqctl list_permissions -p <vhostName>`
+* 删除一个虚拟主机 `rabbitmqctl delete_vhost <vhostName>`
