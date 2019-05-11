@@ -27,6 +27,7 @@ sudo rabbitmqctl list_permissions -p <vhostName>
 sudo rabbitmqctl clear_permissions [-p VHostPath] User
 ```
 
-### rabbitmqctl 用户常用指令
+### rabbitmqctl 虚拟机常用指令
 * 查看虚拟机列表 `sudo rabbitmqctl list_vhosts`
 * 添加一个虚拟主机 `sudo rabbitmqctl add_vhost`
+* 查看指定虚拟主机下的权限 `sudo rabbitmqctl list_permissions -p <vhostName>`
