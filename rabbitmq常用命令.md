@@ -12,14 +12,15 @@ service rabbitmq-server restart  # 重启
 * 删除用户 `sudo rabbitmqctl delete_user <username>`
 * 修改用户的密码 `sudo rabbitmqctl change_password <username> <newpassword>`
 * 为用户赋权
+
 ```
 // 使用户user1具有vhost1这个virtual host中所有资源的配置、写、读权限以便管理其中的资源
-sudo rabbitmqctl  set_permissions -p vhost1 user1 '.*' '.*' '.*' 
+sudo rabbitmqctl  set_permissions -p <vhostName> <username> '.*' '.*' '.*' 
  
 // 查看权限
-sudo rabbitmqctl list_user_permissions user1
+sudo rabbitmqctl list_user_permissions <username>
  
-sudo rabbitmqctl list_permissions -p vhost1
+sudo rabbitmqctl list_permissions -p <vhostName>
  
 // 清除权限
 sudo rabbitmqctl clear_permissions [-p VHostPath] User
