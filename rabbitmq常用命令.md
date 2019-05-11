@@ -4,7 +4,7 @@ service rabbitmq-server start    # 启动
 service rabbitmq-server stop     # 停止
 service rabbitmq-server restart  # 重启
 
-### rabbitmqctl 常用指令
+### rabbitmqctl 用户常用指令
 * 查看用户列表 `sudo rabbitmqctl list_users`
 * 新增用户 `sudo rabbitmqctl add_user <username> <password>`
 * 设置用户权限标签 `sudo rabbitmqctl set_user_tags <username> administrator`
@@ -17,6 +17,7 @@ service rabbitmq-server restart  # 重启
 // sudo rabbitmqctl  set_permissions  -p  VHostPath  User  ConfP  WriteP  ReadP
 sudo rabbitmqctl  set_permissions -p <vhostName> <username> '.*' '.*' '.*' 
 
+
 // 查看权限
 sudo rabbitmqctl list_user_permissions <username>
 
@@ -26,3 +27,6 @@ sudo rabbitmqctl list_permissions -p <vhostName>
 sudo rabbitmqctl clear_permissions [-p VHostPath] User
 ```
 
+### rabbitmqctl 用户常用指令
+* 查看虚拟机列表 `sudo rabbitmqctl list_vhosts`
+* 添加一个虚拟主机 `sudo rabbitmqctl add_vhost`
