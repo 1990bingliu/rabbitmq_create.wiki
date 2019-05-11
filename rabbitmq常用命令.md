@@ -16,12 +16,12 @@ service rabbitmq-server restart  # 重启
 // 使用户user1具有vhost1这个virtual host中所有资源的配置、写、读权限以便管理其中的资源
 // sudo rabbitmqctl  set_permissions  -p  VHostPath  User  ConfP  WriteP  ReadP
 sudo rabbitmqctl  set_permissions -p <vhostName> <username> '.*' '.*' '.*' 
- 
+
 // 查看权限
 sudo rabbitmqctl list_user_permissions <username>
- 
+
 sudo rabbitmqctl list_permissions -p <vhostName>
- 
+
 // 清除权限
 sudo rabbitmqctl clear_permissions [-p VHostPath] User
 ```
