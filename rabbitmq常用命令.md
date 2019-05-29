@@ -28,7 +28,7 @@ rabbitmqctl set_permissions -p /testhost1 admin "^queue.*" ".*" ".*"
 
 * 查看用户的各主机下的权限 `sudo rabbitmqctl list_user_permissions <username>`
 * 查看指定主机下的所有用户权限 `sudo rabbitmqctl list_permissions -p <vhostName>`
-* 清除权限 `sudo rabbitmqctl clear_permissions [-p VHostPath] User`
+* 清除权限 `sudo rabbitmqctl clear_permissions [-p VHostPath] <username>`
 
 ### rabbitmqctl 虚拟机常用指令
 * 查看虚拟机列表 `sudo rabbitmqctl list_vhosts`
