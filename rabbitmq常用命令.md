@@ -37,4 +37,4 @@ rabbitmqctl set_permissions -p /testhost1 admin "^queue.*" ".*" ".*"
 * 删除一个虚拟主机 `sudo rabbitmqctl delete_vhost <vhostName>`
 
 ### 其它指令
-* 清空消息队列 `rabbitmqctl -p <vhostpath> purge_queue <queue>
+* 清空消息队列 `rabbitmqctl -p <vhostpath> purge_queue <queue>`
