@@ -13,4 +13,6 @@
 ```
 
 最后认为是erlang与rabbitmq的版本不匹配。与把erlang与rabbitmq都重新卸载；查看了apt-cache的erlang与rabbitmq的的版本；
-发现apt自动安装的erlang；
+发现单独用apt自动安装的erlang 版本是最新的，而rabbitmq的版本不是最新；
+
+最后去官网按官网的步骤走了一编，成功
